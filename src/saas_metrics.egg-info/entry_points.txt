@@ -1,0 +1,3 @@
+[console_scripts]
+omora-local = saas_metrics.database.main:entry_setup_local_db
+omora-remote = saas_metrics.database.main:entry_to_remote

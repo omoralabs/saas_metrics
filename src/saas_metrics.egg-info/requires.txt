@@ -1,0 +1,6 @@
+dbt>=1.0.0.40.14
+dbt-duckdb>=1.10.0
+dotenv>=0.9.9
+duckdb==1.4.3
+polars
+pyarrow
