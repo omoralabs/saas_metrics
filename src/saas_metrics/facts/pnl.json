@@ -1,0 +1,36 @@
+{
+  "table_name": "pnl",
+  "primary_key": ["date", "gl_account_id", "value_type_id"],
+  "fields": {
+    "date": {
+      "type": "DATE NOT NULL",
+      "description": "Foreign key to dates(date)"
+    },
+    "gl_account_id": {
+      "type": "INTEGER NOT NULL",
+      "description": "Foreign key to gl_accounts(id)"
+    },
+    "value_type_id": {
+      "type": "INTEGER NOT NULL",
+      "description": "Foreign key to value_types(id)"
+    },
+    "amount": {
+      "type": "INTEGER NOT NULL",
+      "description": "Fact registered in a currency unit"
+    }
+  },
+  "foreign_keys": [
+    {
+      "field": "date",
+      "references": "dates(date)"
+    },
+    {
+      "field": "gl_account_id",
+      "references": "gl_accounts(id)"
+    },
+    {
+      "field": "value_type_id",
+      "references": "value_types(id)"
+    }
+  ]
+}

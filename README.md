@@ -1,5 +1,3 @@
-THIS IN WIP
-
 # SaaS Metrics
 
 A production-grade SaaS metrics report blueprint built on **Omora Labs** components. This system demonstrates how semantic layers, facts, transformations, and reporting work together to deliver automated cash balances reporting.

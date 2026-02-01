@@ -1,2 +1,4 @@
 saas_metrics_dbt/logs/
 saas_metrics_dbt/target/
+*egg-info
+__pycache__
